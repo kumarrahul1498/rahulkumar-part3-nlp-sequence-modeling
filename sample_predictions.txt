@@ -1,0 +1,12 @@
+Sample Predictions
+
+This file will be regenerated after running the notebook with the actual dataset.
+
+Example format:
+Text: I need help resetting my password.
+Actual Label: technical_support
+Predicted Label: technical_support
+
+Text: I was charged twice for my order.
+Actual Label: billing
+Predicted Label: billing

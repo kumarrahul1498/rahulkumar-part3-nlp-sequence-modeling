@@ -1,0 +1,3 @@
+model,accuracy,precision_macro,recall_macro,f1_macro
+Logistic Regression + TF-IDF,To be generated after running notebook,To be generated after running notebook,To be generated after running notebook,To be generated after running notebook
+LSTM Sequence Model,To be generated after running notebook,To be generated after running notebook,To be generated after running notebook,To be generated after running notebook
